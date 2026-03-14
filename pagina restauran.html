@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Taqueria Tacompadre</title>
+<link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+<div class="contenedor">
+
+<!-- LADO IZQUIERDO -->
+<div class="izquierda">
+
+<img src="logo t.png" class="logo">
+
+<h1>Tacompadre</h1>
+<p>Comida tradicional yucateca</p>
+
+<img src="Tacos.jpg" class="imagen-comida">
+
+<div class="menu">
+
+<h2>Nuestros Tacos</h2>
+
+<div class="platos">
+<div>Cochinita pibil</div>
+<div>Lechon al horno</div>
+<div>Castacan</div>
+</div>
+
+<p class="precio">Orden de 4 pz $99</p>
+
+</div>
+
+</div>
+
+
+<!-- LADO DERECHO -->
+<div class="derecha">
+
+<h2>Realiza tu pedido</h2>
+
+<form id="pedidoForm">
+
+<label>Tacos</label>
+<select name="tacos" required>
+<option value="">Selecciona</option>
+<option>Cochinita pibil</option>
+<option>Lechon al horno</option>
+<option>Castacan</option>
+</select>
+
+<label>Órdenes</label>
+<input type="number" name="ordenes" id="ordenes" min="1" required>
+
+<label>Total del pedido</label>
+<input type="text" id="total" readonly>
+
+<input type="hidden" name="total" id="totalHidden">
+
+<label>Nombre</label>
+<input type="text" name="nombre" required>
+
+<label>Dirección</label>
+<input type="text" name="direccion" required>
+
+<label>Teléfono</label>
+<input type="tel" name="telefono" required>
+
+<button type="submit">Enviar Pedido</button>
+
+</form>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
